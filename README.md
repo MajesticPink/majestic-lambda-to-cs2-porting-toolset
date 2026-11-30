@@ -19,7 +19,7 @@ The add-on panel is in **3D Viewport → Sidebar (N) → λ to CS2**. The wizard
 
 ## Blender 4.0 and 4.1
 
-Blender's extension repository system starts with Blender 4.2. On Blender 4.0 or 4.1, install the add-on manually from its ZIP package or install the package folder as a legacy add-on.
+Blender's extension repository system starts with Blender 4.2. On Blender 4.0 or 4.1, download and extract this repository's source ZIP, then copy `majestic_λ_to_CS2_Porting_Toolset` into Blender's user `scripts/addons` directory (commonly `%APPDATA%\Blender Foundation\Blender\4.x\scripts\addons`). Restart Blender and enable the add-on under **Edit → Preferences → Add-ons**.
 
 ## Languages
 
