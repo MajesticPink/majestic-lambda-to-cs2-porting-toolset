@@ -3,10 +3,17 @@
 bl_info = {
     "name": "Majestic λ to CS2 Model Porting Toolset",
     "author": "Majestic Pink",
-    "version": (1, 0, 0),
+    "version": (1, 0, 1),
     "blender": (4, 0, 0),
     "location": "3D Viewport > Sidebar (N) > λ to CS2 | File > Export > Majestic λ to CS2",
-    "description": "Prepare CS2 CT rigs with bone mapping, renaming, orientation checks, and FBX/DMX export. Includes 7 UI translations; English is the fallback.",
+    "description": (
+        "Designed to minimize manual work when preparing custom character rigs for CS2 CT exports. "
+        "Includes automatic mapping of custom bones to known CT bones; a searchable table for "
+        "manual mapping, with required and optional bones; bone renaming while preserving hierarchy "
+        "and weights; pose-aware orientation and roll tools; compatibility and quality-of-life "
+        "checks; and FBX export with a CS2 preset or optional DMX export through SourceTool. "
+        "The interface includes seven translations, with English as the fallback."
+    ),
     "category": "Rigging",
 }
 

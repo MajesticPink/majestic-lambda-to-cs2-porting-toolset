@@ -1,8 +1,8 @@
 schema_version = "1.0.0"
 id = "majestic_lambda_to_cs2_porting_toolset"
-version = "1.0.0"
+version = "1.0.1"
 name = "Majestic λ to CS2 Model Porting Toolset"
-tagline = "Prepare custom character rigs for CS2 CT exports"
+tagline = "Map, orient and export custom character rigs for CS2 CT"
 maintainer = "Majestic Pink"
 type = "add-on"
 tags = ["Rigging", "Import-Export"]
