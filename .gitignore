@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/build_extension_repo.bat
+!/majestic_*_to_CS2_Porting_Toolset/
+!/majestic_*_to_CS2_Porting_Toolset/**
+!/docs/
+!/docs/**
+
+**/__pycache__/
+**/*.py[cod]

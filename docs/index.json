@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "assetlib_auth_method": "PER_LIBRARY",
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "majestic_lambda_to_cs2_porting_toolset",
+      "name": "Majestic \u03bb to CS2 Model Porting Toolset",
+      "tagline": "Prepare custom character rigs for CS2 CT exports",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "Majestic Pink",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "website": "https://github.com/MajesticPink/majestic-lambda-to-cs2-porting-toolset",
+      "copyright": [
+        "2026 Majestic Pink"
+      ],
+      "tags": [
+        "Rigging",
+        "Import-Export"
+      ],
+      "archive_url": "./majestic_lambda_to_cs2_porting_toolset-1.0.0.zip",
+      "archive_size": 63514,
+      "archive_hash": "sha256:27fe35f1478a44492409a2739f17a1c7e12e321b875edd85390f6ae9a074f8d1"
+    }
+  ]
+}
