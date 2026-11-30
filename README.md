@@ -1,6 +1,16 @@
 # Majestic λ to CS2 Model Porting Toolset
 
-A Blender add-on for mapping custom character rigs to the CS2 CT skeleton, preparing bone names and orientations, checking common compatibility issues, and exporting FBX or DMX.
+A Blender add-on designed to automate the porting process of custom CS2 models as much as possible.
+
+## Features
+
+- automatic/manual bone mapping to batch rename required/optional bones to CS2 CT standard names (with possibility to append "_c" for older proportion trick). `1 click`
+- automatic bone rotating and rolling with model pose awareness option for when custom models are in a different A, T or Y poses. `1 click`
+- automatic total weight limiting to CS2's standard and shape key baking/removal at every export. Option to export in a CS2 friendly .FBX preset or .DMX binary 9, Modeldoc 22 format. `1 click`
+- Warnings and suggestions for various events (like a missing required bone or model triangle count being > 35k).
+- A "do all the steps" button.
+
+Essentially, reducing hours of work into ~3 clicks (or 1 singular click) = More time spent in workshop tools editor :'D
 
 ## Install from Blender's extension repository
 
@@ -21,26 +31,27 @@ The add-on panel is in **3D Viewport → Sidebar (N) → λ to CS2**. The wizard
 
 Blender's extension repository system starts with Blender 4.2. On Blender 4.0 or 4.1, download and extract this repository's source ZIP, then copy `majestic_λ_to_CS2_Porting_Toolset` into Blender's user `scripts/addons` directory (commonly `%APPDATA%\Blender Foundation\Blender\4.x\scripts\addons`). Restart Blender and enable the add-on under **Edit → Preferences → Add-ons**.
 
+(This will be simplified with a legacy .zip file later, to allow "install from disk")
+
 ## Languages
 
-The add-on follows Blender's interface language. Enable interface translations in **Preferences → Interface → Translation**. It includes Georgian, French, Spanish, Russian, Japanese, Simplified Chinese, and Korean translations; English is the fallback.
-
-## Publishing an update
-
-Update the version in both `blender_manifest.toml` and `__init__.py`, then rebuild the extension package and repository index:
-
-```powershell
-.\build_extension_repo.bat "C:\path\to\blender.exe"
-```
-
-Commit and push the updated source, `docs` directory, and any generated versioned package. Blender users can then check the repository for updates instead of reinstalling a ZIP.
+The add-on follows Blender's interface language. Enable interface translations in **Preferences → Interface → Translation**. It includes:
+Georgian,
+French,
+Spanish,
+Russian,
+Japanese,
+Simplified Chinese,
+Korean,
+English (default and fallback).
 
 ## Acknowledgements
 
-- Oylsister — EnemyDowns
-- Andrei and Otakku — cOLa TeaM
-- Source2 ZE, especially gxp
-- Toppi / PulseModel — `ag2proportion.exe`
+- Oylsister from EnemyDowns
+- Andrei and Otakku from cOLa-TeaM
+- gxp from Source2 ZE
+- Toppi for PulseModel
+- The community
 
 ## License
 
