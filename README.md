@@ -1,6 +1,9 @@
 # Majestic λ to CS2 Model Porting Toolset
 
 A Blender add-on designed to automate the porting process of custom CS2 models as much as possible.
+(Note: I've noticed that Deadlock models share CS2 bone architecture so technically you can accelerate your Blender workflow for deadlock as well!)
+
+Video tutorial: https://youtu.be/fKv_9nbDUFw
 
 ## Features
 
